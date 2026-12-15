@@ -587,3 +587,20 @@ h2 {
       width: 100%;
     }
   }  
+
+@media (max-width: 768px) {
+  main,
+  .container,
+  .projects-container,
+  .cards-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    gap: 1.25rem;
+  }
+
+  .card,
+  .project-card {
+    margin-bottom: 1.25rem;
+    padding: 1rem;
+  }
+}
